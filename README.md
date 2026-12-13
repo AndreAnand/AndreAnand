@@ -19,6 +19,12 @@ My background is hands-on software engineering, test automation and CI/CD, and I
 
 **What the evals found:** the decision eval caught a rule-priority bug that sent only 73% of suspicious claims to the anti-fraud unit. The fix brought it to 100%. A prompt-injection detector scored 0% recall on attacks it had never seen, and was replaced with an allow-list design. Both findings are documented in the repos.
 
+### 📘 Also: AI Engineering Playbook
+
+**[ai-engineering-playbook](https://github.com/AndreAnand/ai-engineering-playbook)**: how I run AI engineering work, as reusable templates. Engagement brief, eval policy, model rollout checklist, connector security review, blameless postmortems, team operating model, hiring rubric and interview loop. Every template has a filled example from ClaimPilot, including the incidents.
+
+For the delivery side of ClaimPilot (plan, team, cost per note, risks, decisions for leadership), read the **[engineering manager's view](https://github.com/AndreAnand/claimpilot-platform/blob/main/docs/engineering-manager-view.md)**.
+
 ### 🧰 Toolbox
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
