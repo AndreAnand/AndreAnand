@@ -2,7 +2,7 @@
 
 **AI Engineering Manager.** I take AI from a promising demo to a system a business can trust: it is connected safely to real data, it makes decisions you can explain, its outputs are measured, and it can be run by the team that inherits it.
 
-My background is hands-on software engineering, test automation and CI/CD, and I now lead the design and delivery of LLM and agent systems. I care about the parts that decide whether AI works in production: guardrails, evaluation, observability and clear ownership.
+My background is hands-on software engineering, test automation and CI/CD, and I now more into the design and delivery of LLM and agent systems. I care about the parts that decide whether AI works in production: guardrails, evaluation, observability and clear ownership.
 
 ### 🚀 Featured project: ClaimPilot
 
